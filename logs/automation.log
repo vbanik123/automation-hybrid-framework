@@ -1,0 +1,63 @@
+2026-02-17 09:12:19 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [F:\selenium-hybrid-framework\hybridFramework-workspace\automation-hybrid-framework\master.xml] otherwise TestNG may fail or not work as expected.
+2026-02-17 09:13:12 INFO  TC001_AccountRegistrationTest:20 - *************** Starting the TC001_AccountRegistrationTest ******************
+2026-02-17 09:13:13 INFO  TC001_AccountRegistrationTest:26 - Clicked on My Account Link
+2026-02-17 09:13:17 INFO  TC001_AccountRegistrationTest:28 - Clicked on My Registere Link
+2026-02-17 09:13:17 INFO  TC001_AccountRegistrationTest:31 - Providing customer details
+2026-02-17 09:13:21 INFO  TC001_AccountRegistrationTest:42 - Validating expected message
+2026-02-17 09:13:21 INFO  TC001_AccountRegistrationTest:63 - *************** Finished the TC001_AccountRegistrationTest ******************
+2026-02-17 09:13:33 INFO  TC002_LoginTest:16 - ************ Starting Test case TC002 Login Test ***************
+2026-02-17 09:13:38 INFO  TC002_LoginTest:39 - ************ Finished Test case TC002 Login Test ***************
+2026-02-17 09:23:21 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [F:\selenium-hybrid-framework\hybridFramework-workspace\automation-hybrid-framework\master_extent_report.xml] otherwise TestNG may fail or not work as expected.
+2026-02-17 09:24:02 INFO  TC001_AccountRegistrationTest:20 - *************** Starting the TC001_AccountRegistrationTest ******************
+2026-02-17 09:24:03 INFO  TC001_AccountRegistrationTest:26 - Clicked on My Account Link
+2026-02-17 09:24:07 INFO  TC001_AccountRegistrationTest:28 - Clicked on My Registere Link
+2026-02-17 09:24:07 INFO  TC001_AccountRegistrationTest:31 - Providing customer details
+2026-02-17 09:24:12 INFO  TC001_AccountRegistrationTest:42 - Validating expected message
+2026-02-17 09:24:12 INFO  TC001_AccountRegistrationTest:63 - *************** Finished the TC001_AccountRegistrationTest ******************
+2026-02-17 09:24:25 INFO  TC002_LoginTest:16 - ************ Starting Test case TC002 Login Test ***************
+2026-02-17 09:24:31 INFO  TC002_LoginTest:39 - ************ Finished Test case TC002 Login Test ***************
+2026-02-17 10:03:30 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [F:\selenium-hybrid-framework\hybridFramework-workspace\automation-hybrid-framework\master_extent_report.xml] otherwise TestNG may fail or not work as expected.
+2026-02-17 10:04:06 INFO  TC001_AccountRegistrationTest:20 - *************** Starting the TC001_AccountRegistrationTest ******************
+2026-02-17 10:04:07 INFO  TC001_AccountRegistrationTest:26 - Clicked on My Account Link
+2026-02-17 10:04:11 INFO  TC001_AccountRegistrationTest:28 - Clicked on My Registere Link
+2026-02-17 10:04:11 INFO  TC001_AccountRegistrationTest:31 - Providing customer details
+2026-02-17 10:04:14 INFO  TC001_AccountRegistrationTest:42 - Validating expected message
+2026-02-17 10:04:14 INFO  TC001_AccountRegistrationTest:63 - *************** Finished the TC001_AccountRegistrationTest ******************
+2026-02-17 10:04:25 INFO  TC002_LoginTest:16 - ************ Starting Test case TC002 Login Test ***************
+2026-02-17 10:04:31 INFO  TC002_LoginTest:39 - ************ Finished Test case TC002 Login Test ***************
+2026-02-17 10:09:17 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [F:\selenium-hybrid-framework\hybridFramework-workspace\automation-hybrid-framework\master_extent_report.xml] otherwise TestNG may fail or not work as expected.
+2026-02-17 10:10:12 INFO  TC001_AccountRegistrationTest:20 - *************** Starting the TC001_AccountRegistrationTest ******************
+2026-02-17 10:10:13 INFO  TC001_AccountRegistrationTest:26 - Clicked on My Account Link
+2026-02-17 10:10:17 INFO  TC001_AccountRegistrationTest:28 - Clicked on My Registere Link
+2026-02-17 10:10:17 INFO  TC001_AccountRegistrationTest:31 - Providing customer details
+2026-02-17 10:10:20 INFO  TC001_AccountRegistrationTest:42 - Validating expected message
+2026-02-17 10:10:20 INFO  TC001_AccountRegistrationTest:63 - *************** Finished the TC001_AccountRegistrationTest ******************
+2026-02-17 10:10:33 INFO  TC002_LoginTest:16 - ************ Starting Test case TC002 Login Test ***************
+2026-02-17 10:10:38 INFO  TC002_LoginTest:39 - ************ Finished Test case TC002 Login Test ***************
+2026-02-17 10:13:19 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [F:\selenium-hybrid-framework\hybridFramework-workspace\automation-hybrid-framework\master_extent_report.xml] otherwise TestNG may fail or not work as expected.
+2026-02-17 10:13:19 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [F:\selenium-hybrid-framework\hybridFramework-workspace\automation-hybrid-framework\grouping_extent_report.xml] otherwise TestNG may fail or not work as expected.
+2026-02-17 10:13:20 WARN  TestNG:133 - Ignoring duplicate listener : utilities.ExtentReportManager
+2026-02-17 10:13:36 INFO  TC001_AccountRegistrationTest:20 - *************** Starting the TC001_AccountRegistrationTest ******************
+2026-02-17 10:13:37 INFO  TC001_AccountRegistrationTest:26 - Clicked on My Account Link
+2026-02-17 10:13:41 INFO  TC001_AccountRegistrationTest:28 - Clicked on My Registere Link
+2026-02-17 10:13:41 INFO  TC001_AccountRegistrationTest:31 - Providing customer details
+2026-02-17 10:13:44 INFO  TC001_AccountRegistrationTest:42 - Validating expected message
+2026-02-17 10:13:44 INFO  TC001_AccountRegistrationTest:63 - *************** Finished the TC001_AccountRegistrationTest ******************
+2026-02-17 10:13:55 INFO  TC002_LoginTest:16 - ************ Starting Test case TC002 Login Test ***************
+2026-02-17 10:14:01 INFO  TC002_LoginTest:39 - ************ Finished Test case TC002 Login Test ***************
+2026-02-17 10:14:19 INFO  TC001_AccountRegistrationTest:20 - *************** Starting the TC001_AccountRegistrationTest ******************
+2026-02-17 10:14:20 INFO  TC001_AccountRegistrationTest:26 - Clicked on My Account Link
+2026-02-17 10:14:25 INFO  TC001_AccountRegistrationTest:28 - Clicked on My Registere Link
+2026-02-17 10:14:25 INFO  TC001_AccountRegistrationTest:31 - Providing customer details
+2026-02-17 10:14:39 INFO  TC001_AccountRegistrationTest:42 - Validating expected message
+2026-02-17 10:14:39 INFO  TC001_AccountRegistrationTest:63 - *************** Finished the TC001_AccountRegistrationTest ******************
+2026-02-17 10:14:56 INFO  TC002_LoginTest:16 - ************ Starting Test case TC002 Login Test ***************
+2026-02-17 10:15:05 INFO  TC002_LoginTest:39 - ************ Finished Test case TC002 Login Test ***************
+2026-02-17 10:15:21 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-02-17 10:15:31 INFO  TC_003_LoginDDT:78 - **** Finished TC_003_LoginDDT *****
+2026-02-17 10:15:31 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-02-17 10:15:38 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-02-17 10:15:45 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-02-17 10:16:13 INFO  TC_003_LoginDDT:78 - **** Finished TC_003_LoginDDT *****
+2026-02-17 10:16:14 INFO  TC_003_LoginDDT:26 - **** Starting TC_003_LoginDDT *****
+2026-02-17 10:16:22 INFO  TC_003_LoginDDT:78 - **** Finished TC_003_LoginDDT *****
